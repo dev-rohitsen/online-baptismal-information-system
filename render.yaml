@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: online-baptismal-information-system
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    envVars:
+      - key: CF_ACCOUNT_ID
+        value: d5268a76d193e49075d78b9d5c7af788
+      - key: CF_D1_DATABASE_ID
+        value: 47539a46-64f3-4a79-b0fc-64c4b9f2d0e4
+      - key: CF_D1_DATABASE_NAME
+        value: obis
+      - key: CF_API_TOKEN
+        sync: false

@@ -1,0 +1,5 @@
+.git
+.env
+bims/.env
+*.md
+render.yaml
